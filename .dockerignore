@@ -1,0 +1,11 @@
+**/bin
+**/obj
+.vs
+.git
+.gitignore
+.env
+.env.local
+.env.*.local
+TestResults
+*.user
+*.suo

@@ -1,0 +1,10 @@
+﻿global using ERPInventory.Application.Abstraction;
+global using ERPInventory.Application.Abstraction.Persistence;
+global using ERPInventory.Application.Abstraction.Realtime;
+global using ERPInventory.Application.Extensions;
+global using ERPInventory.Domain.Base;
+global using ERPInventory.Domain.Base.Dto;
+global using ERPInventory.Domain.Shared.Enum;
+global using Microsoft.AspNetCore.Http;
+global using Microsoft.EntityFrameworkCore;
+global using MediatR;
